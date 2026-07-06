@@ -1,0 +1,51 @@
+customer_id,full_name,city,amount,payment_channel,notes
+CUST001,Ali Yılmaz,İstanbul,120.5,card,
+CUST002,Ayşe Demir,Ankara,250.0,cash,
+CUST003,Mehmet Kaya,İzmir,,card,regular customer
+CUST004,Zeynep Arslan,Bursa,0.0,,
+CUST005,Can Öz,Antalya,340.75,transfer,
+CUST006,Elif Şahin,,190.0,card,
+CUST007,Mert Aydın,Konya,,cash,late payment
+CUST008,Deniz Koç,,410.0,,
+CUST009,Burak Çelik,Eskişehir,,card,
+CUST010,Selin Kurt,Samsun,305.0,,vip
+CUST011,Ali Yılmaz,İstanbul,120.5,card,
+CUST012,Ece Yıldız,Trabzon,500.0,transfer,normal
+CUST013,Onur Taş,Kayseri,,card,
+CUST014,İrem Polat,Diyarbakır,275.0,,
+CUST015,Kerem Eren,Mersin,,cash,
+CUST016,Sude Akın,İstanbul,330.0,card,
+CUST017,Arda Güneş,Ankara,425.0,transfer,
+CUST018,Melis Kara,İzmir,,card,
+CUST019,Bora Işık,Bursa,600.0,,ok
+CUST020,Nazlı Er,Antalya,,cash,
+CUST021,Cem Uçar,Konya,710.0,card,
+CUST022,Duru Can,,,transfer,
+CUST023,Emre Deniz,Eskişehir,455.0,card,
+CUST024,Lara Aslan,Samsun,520.0,cash,
+CUST025,Kaan Yalçın,Trabzon,,card,special
+CUST026,,Kayseri,610.0,,
+CUST027,Eren Bulut,Diyarbakır,,transfer,normal
+CUST028,Asya Yaman,Mersin,730.0,card,
+CUST029,Tolga Kılıç,İstanbul,850.0,,vip
+CUST030,Defne Şen,Ankara,,cash,
+CUST031,Utku Baş,İzmir,390.0,card,
+CUST032,Yasemin Efe,Bursa,430.0,transfer,
+CUST033,Ozan Alp,Antalya,,card,
+CUST034,Nehir Soy,Konya,550.0,,regular
+CUST035,,,,cash,
+CUST036,Ege Kaplan,Eskişehir,650.0,card,
+CUST037,İdil Koç,Samsun,780.0,transfer,ok
+CUST038,Baran Acar,Trabzon,,card,
+CUST039,Maya Tekin,Kayseri,920.0,,
+CUST040,Alp Sezer,Diyarbakır,,cash,
+CUST041,Dila Bora,Mersin,810.0,card,
+CUST042,Rüzgar Oral,İstanbul,,transfer,
+CUST043,Mira Demir,Ankara,470.0,card,
+CUST044,Efe Kaya,İzmir,,cash,normal
+CUST045,İpek Arı,Bursa,690.0,,
+CUST046,,Antalya,,card,
+CUST047,Ela Uslu,Konya,740.0,transfer,
+CUST048,Yiğit Er,,,card,
+CUST049,Nisa Ay,Eskişehir,,cash,vip
+CUST050,Aras İnce,Samsun,880.0,card,
